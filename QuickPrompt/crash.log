@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "E:\MyTool\QuickPrompt\main.py", line 125, in <module>
+    QuickPromptApp().run()
+    ~~~~~~~~~~~~~~^^
+  File "E:\MyTool\QuickPrompt\main.py", line 72, in __init__
+    self.window = MainWindow(self.hotkey_manager)
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "E:\MyTool\QuickPrompt\ui\main_window.py", line 25, in __init__
+    self._build_ui()
+    ~~~~~~~~~~~~~~^^
+  File "E:\MyTool\QuickPrompt\ui\main_window.py", line 71, in _build_ui
+    f"font-weight: {Font.W_BOLD}; border: none; border-radius: {Radius.SM}px; padding: 6px 14px; }}"
+                                                                ^^^^^^
+NameError: name 'Radius' is not defined

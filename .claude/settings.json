@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "Bash": {
+      "allow": [
+        "python *",
+        "pip *",
+        "uv *",
+        "git *",
+        "pytest *",
+        "mypy *",
+        "ruff *"
+      ]
+    }
+  }
+}
